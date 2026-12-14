@@ -47,6 +47,8 @@ Review requested access before installing. Use public access where offered. Avai
 
 The same server can list company tools. Those require a supported OAuth client, explicit consent and an active owner or administrator role in one Coco company. Installing this package grants no access to a company. If a host requires sign-in before a public query and cannot complete it, use another supported client. Never paste a key, token or password into a prompt or configuration file.
 
+If the Coco consent screen has no company selector, have the company owner open **Settings → Members** in Coco and choose **Enable team invitations**. This links the workspace to Clerk. Then reconnect the Coco account in your assistant and select that company when granting access. You can complete this setup without inviting anyone.
+
 ## Sources and privacy
 
 Use only public search terms. Coco sends the topic to the selected sources, which can include [TED](https://ted.europa.eu/), [Himalayas](https://himalayas.app/) and [Hacker News Search](https://hn.algolia.com/). Keep the original links and credit Himalayas for job listings. A hiring signal suggests a possible need. It does not establish buying intent. Public research sends no outreach.
