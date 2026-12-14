@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "coco",
-  "version": "0.5.0",
-  "description": "Find open tenders, hiring signals and public product requests. Compare dated evidence and open the original sources with Coco.",
+  "version": "0.5.3",
+  "description": "Find open TED tenders and public requests for product recommendations. Compare dated evidence and open the original sources with Coco.",
   "author": {
     "name": "Coco Agent Foundation",
     "url": "https://cocoagent.co"
@@ -13,7 +13,6 @@
     "prospecting",
     "research",
     "sales",
-    "tenders",
-    "hiring"
+    "tenders"
   ]
 }

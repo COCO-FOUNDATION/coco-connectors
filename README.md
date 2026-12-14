@@ -2,13 +2,13 @@
 
 <img src="./assets/coco.png" width="84" alt="Coco">
 
-Find organizations with a reason to talk to you. Search open tenders, remote jobs and requests for product recommendations from your AI assistant. Check each signal against the original source before you reach out.
+Find organizations with a reason to talk to you. Search open TED tenders from your AI assistant. Claude, Gemini and Grok can also find Ask HN requests for product recommendations. Check each signal against the original source before you reach out.
 
 ## Try a first search
 
-> Find three companies hiring for marketing automation in the last 30 days. Give me the role, date and original listing for each. What should I verify before contacting them?
-
 > Show open tenders for software services. Include the buyer and deadline. Skip notices with a deadline in the past.
+
+In Claude, Gemini or Grok:
 
 > Find recent Ask HN requests for hosting recommendations. Link the discussions.
 
@@ -51,7 +51,7 @@ If the Coco consent screen has no company selector, have the company owner open 
 
 ## Sources and privacy
 
-Use only public search terms. Coco sends the topic to the selected sources, which can include [TED](https://ted.europa.eu/), [Himalayas](https://himalayas.app/) and [Hacker News Search](https://hn.algolia.com/). Keep the original links and credit Himalayas for job listings. A hiring signal suggests a possible need. It does not establish buying intent. Public research sends no outreach.
+Use only public search terms. ChatGPT lead searches use TED. Other connector clients can also search Ask HN. Open the original notice or discussion to verify the evidence. Himalayas job searches are available inside Coco. [TED](https://ted.europa.eu/) · [Hacker News Search](https://hn.algolia.com/). Public research sends no outreach.
 
 [Explore Coco](https://cocoagent.co) · [Setup and permissions](https://cocoagent.co/coco-landing/connector.html) · [Privacy](https://cocoagent.co/privacy) · [Support](https://cocoagent.co/contact)
 
