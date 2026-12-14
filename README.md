@@ -23,9 +23,10 @@ https://cocoagent.co/v1/mcp
 | Assistant | Setup |
 | --- | --- |
 | [Gemini CLI](https://geminicli.com/docs/extensions/) | Install from this repository with the command below. This extension enables the three public tools. |
+| [Gemini web and mobile](https://support.google.com/gemini/answer/17209137) | Eligible personal accounts can add custom MCP apps in Connected Apps on the web. Company sign-in for Gemini is pending. |
 | [Grok Bot](https://docs.grok.com/grok-bot/computer-and-apps) | Open Connect apps, add a custom connector, select Remote HTTPS, name it Coco and enter the server URL. |
 | [Grok](https://docs.grok.com/grok/connectors) | In Connectors, select New Connector, then Custom, and enter the URL. |
-| [Grok Build](https://docs.grok.com/build/agents-window/reference/plugins) | For clients that accept Agent Plugins, use the root `plugin.json` and `mcp.json` together. |
+| [Grok Build](https://docs.grok.com/build/agents-window/reference/plugins) | The Grok Build manifest and HTTP configuration connect to the same public Coco server. |
 | [Claude](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) | Add the URL as a custom remote connector. If you already added Coco, refresh its tools list. |
 | [VS Code](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | Run MCP: Add Server, select HTTP, enter the URL and name the server coco. |
 | [Perplexity](https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026) | Add a custom remote connector with the URL and open authentication for public research. |
@@ -51,3 +52,7 @@ The same server can list company tools. Those require a supported OAuth client, 
 Use only public search terms. Coco sends the topic to the selected sources, which can include [TED](https://ted.europa.eu/), [Himalayas](https://himalayas.app/) and [Hacker News Search](https://hn.algolia.com/). Keep the original links and credit Himalayas for job listings. A hiring signal suggests a possible need. It does not establish buying intent. Public research sends no outreach.
 
 [Explore Coco](https://cocoagent.co) · [Setup and permissions](https://cocoagent.co/coco-landing/connector.html) · [Privacy](https://cocoagent.co/privacy) · [Support](https://cocoagent.co/contact)
+
+## License
+
+Coco Agent Foundation licenses the connector configuration files and setup instructions under the [MIT License](LICENSE). The Coco logo, trademarks and hosted service are excluded from that license.

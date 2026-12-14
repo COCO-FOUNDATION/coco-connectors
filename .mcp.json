@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "coco": {
+      "type": "http",
+      "url": "https://cocoagent.co/v1/mcp"
+    }
+  }
+}
