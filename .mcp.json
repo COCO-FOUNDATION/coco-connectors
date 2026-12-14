@@ -2,7 +2,7 @@
   "mcpServers": {
     "coco": {
       "type": "http",
-      "url": "https://cocoagent.co/v1/mcp"
+      "url": "https://cocoagent.co/v1/mcp?host=connector"
     }
   }
 }

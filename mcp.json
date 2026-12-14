@@ -3,7 +3,7 @@
   "mcpServers": {
     "coco": {
       "type": "streamable-http",
-      "url": "https://cocoagent.co/v1/mcp"
+      "url": "https://cocoagent.co/v1/mcp?host=connector"
     }
   }
 }

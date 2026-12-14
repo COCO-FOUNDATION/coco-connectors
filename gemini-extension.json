@@ -5,7 +5,7 @@
   "mcpServers": {
     "coco": {
       "type": "http",
-      "url": "https://cocoagent.co/v1/mcp",
+      "url": "https://cocoagent.co/v1/mcp?host=connector",
       "includeTools": [
         "find_coco_leads",
         "find_customer_requests",

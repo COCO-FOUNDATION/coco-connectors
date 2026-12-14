@@ -8,7 +8,7 @@ Find organizations with a reason to talk to you. Search open TED tenders from yo
 
 > Show open tenders for software services. Include the buyer and deadline. Skip notices with a deadline in the past.
 
-In Claude, Gemini or Grok:
+In Claude, Gemini or Grok, try this search.
 
 > Find recent Ask HN requests for hosting recommendations. Link the discussions.
 
@@ -17,7 +17,7 @@ In Claude, Gemini or Grok:
 Coco runs a remote Streamable HTTP MCP server. Use the following server URL in a client that accepts a remote MCP connection.
 
 ```text
-https://cocoagent.co/v1/mcp
+https://cocoagent.co/v1/mcp?host=connector
 ```
 
 | Assistant | Setup |
