@@ -1,0 +1,15 @@
+{
+  "name": "coco-connectors",
+  "version": "0.5.0",
+  "description": "Find open tenders, hiring signals and public product requests. Compare dated evidence and open the original sources with Coco.",
+  "mcpServers": {
+    "coco": {
+      "httpUrl": "https://cocoagent.co/v1/mcp",
+      "includeTools": [
+        "find_coco_leads",
+        "find_customer_requests",
+        "get_coco_capabilities"
+      ]
+    }
+  }
+}
